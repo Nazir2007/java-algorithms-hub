@@ -5,8 +5,8 @@ import java.util.Scanner;
 public class Fibonacci{
     public static void main(String[] args) {
         System.out.println("Which Fibonacci number do you want to find?  : ");
-        Scanner in=new Scanner(System.in);
-        int nTH=in.nextInt();
+        Scanner inp=new Scanner(System.in);
+        int nTH=inp.nextInt();
 
         int count=2,ans=0,pre=1;
 

@@ -4,10 +4,10 @@ import java.util.Scanner;
 
 public class Factorial{
     public static void main(String[] args) {
-        Scanner in=new Scanner(System.in);
+        Scanner inp=new Scanner(System.in);
 
         System.out.println("Enter the Factorial number:");
-        int nTH=in.nextInt();
+        int nTH=inp.nextInt();
         int count=1,ans=1,pre=1;
 
         while(count<=nTH){
